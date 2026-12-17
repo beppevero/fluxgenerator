@@ -473,7 +473,7 @@ export const QuotePreview = forwardRef<HTMLDivElement, QuotePreviewProps>(({
         position: 'relative',
       }}>
         <div style={{ marginTop: '30mm', marginBottom: '50px' }}>
-          <img src={gtFleet365Logo} alt="GT Fleet 365" style={{ height: '55px' }} />
+          <img src={gtFleet365Logo} alt="GT Fleet 365" style={{ height: '65px' }} />
         </div>
         <div style={{ textAlign: 'center', marginBottom: '80px', lineHeight: '1.6' }}>
           <span style={{ fontSize: '14px', color: '#333', fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif" }}>Progetto per la</span>
